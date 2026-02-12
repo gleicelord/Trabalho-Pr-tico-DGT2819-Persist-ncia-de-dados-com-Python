@@ -1,0 +1,73 @@
+Trabalho Prático – DGT2819  
+Persistência de Dados com Python
+
+Este repositório contém o desenvolvimento das microatividades e da atividade prática da disciplina **DGT2819 - Persistência de Dados com Python**.
+
+O objetivo do trabalho foi aplicar conceitos de:
+
+- Ordenação de arrays
+- Implementação de algoritmos de ordenação
+- Leitura de arquivos externos
+- Escrita de dados em arquivos
+- Comparação de performance entre algoritmos
+
+Tecnologias Utilizadas
+
+- Python 3.13
+- VS Code
+- Git e GitHub
+
+Microatividade 1 – Ordenação com método nativo
+
+- Criação de arrays numéricos e de strings
+- Utilização do método `sort()`
+- Ordenação crescente e decrescente
+
+Conceito aplicado: método nativo de ordenação do Python.
+
+Microatividade 2 – Bubble Sort
+
+- Implementação manual do algoritmo Bubble Sort
+- Uso de laços aninhados
+- Troca de elementos adjacentes
+
+Conceito aplicado: algoritmo de ordenação baseado em comparação.
+
+Microatividade 3 – Selection Sort
+
+- Implementação manual do algoritmo Selection Sort
+- Identificação do menor elemento
+- Troca de posições
+
+Conceito aplicado: ordenação por seleção.
+
+Microatividade 4 – Leitura de Arquivo
+
+- Uso da função `open()`
+- Leitura com `read()`, `readline()`
+- Utilização da estrutura `with`
+- Manipulação de texto
+
+Conceito aplicado: leitura de dados externos.
+
+Microatividade 5 – Escrita em Arquivo
+
+- Criação de arquivo com modo `"w"`
+- Manipulação de listas
+- Uso de `append()` e `writelines()`
+
+Conceito aplicado: persistência de dados em arquivos externos.
+
+Atividade Prática Final – KDD
+
+O script `kdd.py` realiza:
+
+1. Leitura de um arquivo `.txt`
+2. Separação das palavras usando `split()`
+3. Armazenamento das palavras em uma lista
+4. Ordenação utilizando:
+   - Bubble Sort
+   - Selection Sort
+   - Método nativo `sort()`
+5. Medição do tempo de execução de cada algoritmo
+6. Geração de um novo arquivo com as palavras ordenadas
