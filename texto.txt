@@ -1,0 +1,5 @@
+Persistência de dados com Python.
+Aprendendo a escrever em arquivos externos.
+Manipulação de arquivos.
+Microatividade 5.
+É Carnaval!!!
